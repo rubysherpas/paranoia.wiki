@@ -25,3 +25,5 @@ And then all you need to do is include this in the specs for the model that shou
 ```ruby
 it_behaves_like 'a Paranoid model'
 ```
+
+The above example uses Shoulda Matchers gem (https://github.com/thoughtbot/shoulda-matchers) to work correctly.
