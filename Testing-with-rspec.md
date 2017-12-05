@@ -1,5 +1,16 @@
-There is also an [rspec matcher](https://github.com/radar/paranoia/blob/rails4/lib/paranoia/rspec.rb) available with the gem
+## Using the rspec matcher
 
+There is an [rspec matcher](https://github.com/radar/paranoia/blob/rails4/lib/paranoia/rspec.rb) available with the gem.
+
+```ruby
+require 'rails_helper'
+
+RSpec.describe Foo, type: :model do
+  it { is_expected.to act_as_paranoid }
+end
+```
+
+## Using shared examples
 
 You can use shared examples to help test that models are including `acts_as_paranoid` properly. For example, the following shared examples can be created in `spec/support/shared_examples/paranoia_examples.rb`:
 
